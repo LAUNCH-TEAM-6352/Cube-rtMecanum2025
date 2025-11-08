@@ -39,11 +39,11 @@ public class RobotContainer
     /** The container for the robot. Contains subsystems, OI devices, and commands. */
     public RobotContainer()
     {
-        // Configure the trigger bindings
-        configureBindings();
-
         // Configure the dashboard:
         configureDashboard();
+
+        // Configure the trigger bindings
+        configureBindings();
     }
 
     /**
@@ -68,8 +68,8 @@ public class RobotContainer
 
     private void configureDashboard()
     {
-        SmartDashboard.setDefaultNumber(DashboardConstants.headCwSpeedKey, HeadConstants.cwSpeedDefault);
-        SmartDashboard.setDefaultNumber(DashboardConstants.headCcwSpeedKey, HeadConstants.ccwSpeedDefault);
+        SmartDashboard.putNumber(DashboardConstants.headCwSpeedKey, HeadConstants.cwSpeedDefault);
+        SmartDashboard.putNumber(DashboardConstants.headCcwSpeedKey, HeadConstants.ccwSpeedDefault);
     }
 
     /**

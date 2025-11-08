@@ -37,7 +37,7 @@ public class DriveWithGamepad extends Command
     {
         double forward = gamepad.getLeftY();
         double strafe = -gamepad.getLeftX();
-        double rotation = -gamepad.getRightY();
+        double rotation = -gamepad.getRightX();
 
         // Adjust sensitivity as needed
         forward *= OperatorConstants.maxForward;
