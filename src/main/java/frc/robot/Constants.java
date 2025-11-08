@@ -42,7 +42,7 @@ public final class Constants
 
     public static class KeyConstants
     {
-        public static final int motorRelayChannel = 5;
+        public static final int motorRelayChannel = 0;
     }
 
     public static class OperatorConstants
